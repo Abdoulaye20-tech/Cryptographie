@@ -1,7 +1,5 @@
 import random
 
-# Fonctions préliminaires
-
 def pgcd(a,b):
     while b:
         a,b=b,a%b
@@ -78,8 +76,6 @@ def decodageRSA(C, cle_priv):
 def main():
 
     print("Exemple RSA")
-    
-    # Paramètres de l'exemple
     p, q, e = 3, 11, 3
     v_original = 4
     
@@ -105,7 +101,7 @@ def main():
     else:
         print("Le message déchiffré est incorrect.")
 
-    # Test avec des nombres plus grands (choixCle)
+    # Test avec des nombres plus grands
     print("\nTest avec génération aléatoire")
     p2, q2, e2 = choixCle(100, 50)
     pub2 = clePublique(p2, q2, e2)
