@@ -11,11 +11,8 @@ Ce projet contient des algorithmes cryptographique
 - Python
 
 # Utilisation
-Pour les fichiers .c
+- Pour les fichiers .c
 gcc exemple.c -o exemple.exe
 
-Pour le fichier .py
+- Pour le fichier .py
 python exemple.py
-
-# Structuration du projet
-
